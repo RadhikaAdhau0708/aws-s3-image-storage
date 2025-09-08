@@ -18,4 +18,4 @@ Here is the image hosted on AWS S3:
 5. Shared the public URL.
 
 ## 📷 Screenshot
-![AWS S3 Console](screenshot.png)
+![AWS S3 Console](Screenshot.png)
