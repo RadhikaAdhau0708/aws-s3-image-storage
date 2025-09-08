@@ -8,7 +8,7 @@ This project demonstrates how to:
 
 ## 🌐 Live Demo
 Here is the image hosted on AWS S3:  
-👉 [View Image](https://your-bucket-name.s3.ap-south-1.amazonaws.com/logo.png)
+👉 [View Image](https://myimagebucketdemo0708.s3.us-east-2.amazonaws.com/logo.jpg)
 
 ## 🛠 Steps
 1. Created an S3 bucket in AWS.
